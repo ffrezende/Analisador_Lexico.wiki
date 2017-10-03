@@ -1,15 +1,25 @@
 A gramatica para o analisador Léxico é a seguinte:
 
 Gramática
+
 program ::= program [decl-list] stmt-list end
+
 decl-list ::= decl {decl}
+
 decl ::= type ident-list ";"
+
 ident-list ::= identifier {"," identifier}
+
 type ::= int | string
+
 stmt-list ::= stmt {stmt}
+
 stmt ::= assign-stmt ";" | if-stmt | while-stmt
+
  | read-stmt ";" | write-stmt ";"
+
 assign-stmt ::= identifier "=" simple_expr
+
 if-stmt ::= if condition then stmt-list end
  | if condition then stmt-list else stmt-list end
 condition ::= expression
